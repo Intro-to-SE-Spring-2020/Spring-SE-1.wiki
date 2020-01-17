@@ -5,4 +5,4 @@
    1. [Daniel's Story](https://github.com/Intro-to-SE-Spring-2020/Spring-SE-1/wiki/Daniel's-Story)
    1. [Preston's Story](https://github.com/Intro-to-SE-Spring-2020/Spring-SE-1/wiki/Preston's-Story)
 1. [Meetings](https://github.com/Intro-to-SE-Spring-2020/Spring-SE-1/wiki/Meetings)
-   1. [1-??-2020](https://github.com/Intro-to-SE-Spring-2020/Spring-SE-1/wiki/1--%3F%3F-2020)
+   1. [1-??-2020](https://github.com/Intro-to-SE-Spring-2020/Spring-SE-1/wiki/1-%3F%3F-2020)
