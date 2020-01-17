@@ -4,3 +4,4 @@
    1. [Sam's Story](https://github.com/Intro-to-SE-Spring-2020/Spring-SE-1/wiki/Sam's-Story)
    1. [Daniel's Story](https://github.com/Intro-to-SE-Spring-2020/Spring-SE-1/wiki/Daniel's-Story)
    1. [Preston's Story](https://github.com/Intro-to-SE-Spring-2020/Spring-SE-1/wiki/Preston's-Story)
+1. [Meetings](https://github.com/Intro-to-SE-Spring-2020/Spring-SE-1/wiki/Meetings)
