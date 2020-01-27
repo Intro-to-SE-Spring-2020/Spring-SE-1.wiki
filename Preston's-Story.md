@@ -2,6 +2,7 @@
 * As a user, I want to follow another user.
 * As a user, I want to like a tweet.
 * As a user, I want to post a tweet.
+
 **Other Features**
 * As a user, I want to log in to my account.
 * As a user, I want to log out of my account.
