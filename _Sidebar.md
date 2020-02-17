@@ -1,8 +1,6 @@
 1. [Home](https://github.com/Intro-to-SE-Spring-2020/Spring-SE-1/wiki)
 1. [User Stories](https://github.com/Intro-to-SE-Spring-2020/Spring-SE-1/wiki/User-Stories)
-   1. [Duquan's Story](https://github.com/Intro-to-SE-Spring-2020/Spring-SE-1/wiki/Duquan's-Story)
-   1. [Sam's Story](https://github.com/Intro-to-SE-Spring-2020/Spring-SE-1/wiki/Sam's-Story)
-   1. [Daniel's Story](https://github.com/Intro-to-SE-Spring-2020/Spring-SE-1/wiki/Daniel's-Story)
-   1. [Preston's Story](https://github.com/Intro-to-SE-Spring-2020/Spring-SE-1/wiki/Preston's-Story)
+   1. Core Features We Included
 1. [Meetings](https://github.com/Intro-to-SE-Spring-2020/Spring-SE-1/wiki/Meetings)
    1. [1/17/2020](https://github.com/Intro-to-SE-Spring-2020/Spring-SE-1/wiki/1-17-2020)
+   1. [1/27/2020](https://github.com/Intro-to-SE-Spring-2020/Spring-SE-1/wiki/1-27-2020)
